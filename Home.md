@@ -8,9 +8,9 @@
    Therefore, we need to specify these control regions:
 
 
-   1- [Noise Free Region](https://github.com/mostafa1993/MetScanning/wiki/Noise-Free-Region) (NFR)
+   1- [Noise Free Region](https://github.com/cms-met/MetScanning/wiki/Noise-Free-Region) (NFR)
 
-   2- [Background Enriched Region](https://github.com/mostafa1993/MetScanning/wiki/Background-Enriched-Region) (BER)
+   2- [Background Enriched Region](https://github.com/cms-met/MetScanning/wiki/Background-Enriched-Region) (BER)
 
    We also need to define the performances according to these control regions.
 
