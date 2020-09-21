@@ -16,7 +16,7 @@
 
    In NFR, as aforementioned, the performance of a filter is it's efficiency indeed, so we define the efficiency:
 
-   <img src="http://latex.codecogs.com/svg.latex?\mathrm{Noise~rejection~fraction}=&space;1&space;-&space;\frac{\mathrm{Numerator}}{\mathrm{Denominator}}" title="http://latex.codecogs.com/svg.latex?\mathrm{Noise~rejection~fraction}= 1 - \frac{\mathrm{Numerator}}{\mathrm{Denominator}}" /> 
+   <img src="http://latex.codecogs.com/svg.latex?\mathrm{Efficiency}=\frac{\mathrm{Numerator}}{\mathrm{Denominator}}" title="http://latex.codecogs.com/svg.latex?\mathrm{Efficiency}=\frac{\mathrm{Numerator}}{\mathrm{Denominator}}" />
 
 
    In BER, the noise jection fraction is defined as,
